@@ -1,0 +1,19 @@
+{
+  "version": "0.3.0-alpha.4",
+  "description": "Command line tool for Orvano, the self hosted backend",
+  "homepage": "https://orvano.dev/docs/cli/quickstart/",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/orvanohq/orvano/releases/download/v0.3.0-alpha.4/orvano-cli-0.3.0-alpha.4-win-x64.zip",
+      "hash": "2d96ac2536b21b82756d2fb104542d2ed9c149408797e17482377ad430ee7193",
+      "extract_dir": "orvano-cli-0.3.0-alpha.4-win-x64"
+    },
+    "arm64": {
+      "url": "https://github.com/orvanohq/orvano/releases/download/v0.3.0-alpha.4/orvano-cli-0.3.0-alpha.4-win-arm64.zip",
+      "hash": "6dd4c8d6f5659199820eac23b08b2df6e97d5935bbbb407b3e3858d04f4e0e5d",
+      "extract_dir": "orvano-cli-0.3.0-alpha.4-win-arm64"
+    }
+  },
+  "bin": "orvano.exe"
+}
