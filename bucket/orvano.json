@@ -1,18 +1,18 @@
 {
-  "version": "0.3.0-beta.2",
+  "version": "0.3.0-beta.3",
   "description": "Command line tool for Orvano, the self hosted backend",
   "homepage": "https://orvano.dev/docs/cli/quickstart/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/orvanohq/orvano/releases/download/v0.3.0-beta.2/orvano-cli-0.3.0-beta.2-win-x64.zip",
-      "hash": "f3769f724174c0ab5fb5af236f5dcfb2865150581c9f1e17074b251c0354ea63",
-      "extract_dir": "orvano-cli-0.3.0-beta.2-win-x64"
+      "url": "https://github.com/orvanohq/orvano/releases/download/v0.3.0-beta.3/orvano-cli-0.3.0-beta.3-win-x64.zip",
+      "hash": "5f3e16864d6e12581fa8e750f69507f46e5f9afcd0f6006333064c9faff96aba",
+      "extract_dir": "orvano-cli-0.3.0-beta.3-win-x64"
     },
     "arm64": {
-      "url": "https://github.com/orvanohq/orvano/releases/download/v0.3.0-beta.2/orvano-cli-0.3.0-beta.2-win-arm64.zip",
-      "hash": "2f3816255a1ce872eb2e38371925b278000a59f994c7f037baea6fc54d908f27",
-      "extract_dir": "orvano-cli-0.3.0-beta.2-win-arm64"
+      "url": "https://github.com/orvanohq/orvano/releases/download/v0.3.0-beta.3/orvano-cli-0.3.0-beta.3-win-arm64.zip",
+      "hash": "1768235aab599feb0521bacfbdae42a7936683fc2ede50268f9e078efa26e4d0",
+      "extract_dir": "orvano-cli-0.3.0-beta.3-win-arm64"
     }
   },
   "bin": "orvano.exe"
